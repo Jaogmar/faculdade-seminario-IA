@@ -1,0 +1,22 @@
+# Variáveis sensíveis
+.env
+
+# Dados gerados em runtime
+data/
+*.mp3
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+
+# Modelos baixados
+*.bin
+*.safetensors
